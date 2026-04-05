@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #FF0000;
+  --color-brand-black: #000000;
+  --font-display: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-black text-white font-display;
+  }
+}
+
+.red-glow {
+  text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+.red-border-glow {
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+}
+
+.btn-primary {
+  @apply bg-brand-red text-white font-bold py-4 px-8 rounded-none uppercase tracking-widest transition-all hover:bg-white hover:text-brand-red active:scale-95;
+}
+
+.input-field {
+  @apply bg-zinc-900 border border-zinc-800 text-white p-4 focus:border-brand-red outline-none transition-colors;
+}
